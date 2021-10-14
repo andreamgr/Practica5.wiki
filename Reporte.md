@@ -19,9 +19,9 @@ c.	El código se emplea para controlar el ciclo de trabajo de una salida PWM a 1
 d.	Se debe de observar como la intensidad del led varía de acuerdo al ciclo de trabajo de la señal PWM.
  
 ## Preguntas y resultados
-1.	¿Cu´al timer da servicio al PWM y cu´al al ADC?
-2.	¿C´omo se da servicio de interrupci´on al PWM y al ADC?
-3.	Describa las ventajas y desventajas de atender al PWM y al ADC dentro del programa principal o unasubrutina, en vez de un servicio de interrupci´on
+1.	¿Cuál timer da servicio al PWM y cúal al ADC?
+2.	¿Cómo se da servicio de interrupción al PWM y al ADC?
+3.	Describa las ventajas y desventajas de atender al PWM y al ADC dentro del programa principal o una subrutina, en vez de un servicio de interrupción
  
 ## Adjuntos a reportar
-1. Desarrollar el reporte de la pr´actica en github y anexar una liga a un video demostrativo
+1. Desarrollar el reporte de la práctica en github y anexar una liga a un video demostrativo
