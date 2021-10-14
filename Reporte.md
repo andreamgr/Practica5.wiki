@@ -1,0 +1,27 @@
+# Práctica 5 - ADC y PWM
+ 
+## Descripción
+El estudiante implementará un sistema basado en microcontrolador y desarrollado con el compilador XC8. El sistema tomará una lectura de un potenciómetro conectado en una de las entradas de ADC y lo usará para controlar la salida de un PWM conectado a un led.
+ 
+## Objetivo
+Hacer uso de los registros de configuración del ADC y PWM. 20 puntos extras si las tareas son atendidas a través de una interrupción a partir del ADC.
+Material
+Protoboard
+PIC18F4550
+Potenciómetro
+LCD 16x4
+Led
+ 
+## Desarrollo
+La práctica deberá funcionar de la siguiente manera: a. Al girar la perilla del potenciómetro, se modificará el potencial que entrega a la terminal del ADC del PIC.
+b.	El potencial es convertido en un código de 0 a 1023. El valor que se ha tomado del potenciómetro, mostrado en el LCD.
+c.	El código se emplea para controlar el ciclo de trabajo de una salida PWM a 10KHz, en la que se conecta un led.
+d.	Se debe de observar como la intensidad del led varía de acuerdo al ciclo de trabajo de la señal PWM.
+ 
+## Preguntas y resultados
+1.	¿Cu´al timer da servicio al PWM y cu´al al ADC?
+2.	¿C´omo se da servicio de interrupci´on al PWM y al ADC?
+3.	Describa las ventajas y desventajas de atender al PWM y al ADC dentro del programa principal o unasubrutina, en vez de un servicio de interrupci´on
+ 
+## Adjuntos a reportar
+1. Desarrollar el reporte de la pr´actica en github y anexar una liga a un video demostrativo
