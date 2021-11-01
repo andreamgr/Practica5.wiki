@@ -22,7 +22,16 @@ Hacer uso de los registros de configuración del ADC y PWM. 20 puntos extras si 
 La práctica deberá funcionar de la siguiente manera: a. Al girar la perilla del potenciómetro, se modificará el potencial que entrega a la terminal del ADC del PIC.
 b.El potencial es convertido en un código de 0 a 1023. El valor que se ha tomado del potenciómetro, mostrado en el LCD.
 c.El código se emplea para controlar el ciclo de trabajo de una salida PWM a 10KHz, en la que se conecta un led.
+Para poder realizar esto hicimos uso de una hoja de excel que nos facilita los cálculos
+![image](https://user-images.githubusercontent.com/88679162/139723272-4f685ea2-a2c7-41f6-b8de-2ca6f99c5196.png)
+
 d.Se debe de observar como la intensidad del led varía de acuerdo al ciclo de trabajo de la señal PWM.
+Para ello se debe hace uso de la modulacion del ciclo de trabajo del CCP2 module con esta formula:
+
+![image](https://user-images.githubusercontent.com/88679162/139723450-70d7411e-5efc-4d1f-b70f-ed9c20851029.png)
+
+Para finalmente cargar el siguiente valor, considerando un reloj de 20Mhz: 125
+Y esto con la lectura del ADC y su rutina de interrupción nos permite variar la intensidad de nuestro led.
 
 **SIMULACIÓN EN PROTEUS**
 ![](https://github.com/andreamgr/Practica5/blob/main/proteus.jpeg)
@@ -32,6 +41,7 @@ d.Se debe de observar como la intensidad del led varía de acuerdo al ciclo de t
 
 
 2.¿Cómo se da servicio de interrupción al PWM y al ADC?
+
 ![](https://github.com/andreamgr/Practica5/blob/main/servicio.jpeg)
 
 
