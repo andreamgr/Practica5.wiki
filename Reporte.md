@@ -5,7 +5,8 @@ El estudiante implementará un sistema basado en microcontrolador y desarrollado
  
 ## Objetivo
 Hacer uso de los registros de configuración del ADC y PWM. 20 puntos extras si las tareas son atendidas a través de una interrupción a partir del ADC.
-Material
+
+## Material
 Protoboard
 PIC18F4550
 Potenciómetro
