@@ -17,6 +17,7 @@ La práctica deberá funcionar de la siguiente manera: a. Al girar la perilla de
 b.	El potencial es convertido en un código de 0 a 1023. El valor que se ha tomado del potenciómetro, mostrado en el LCD.
 c.	El código se emplea para controlar el ciclo de trabajo de una salida PWM a 10KHz, en la que se conecta un led.
 d.	Se debe de observar como la intensidad del led varía de acuerdo al ciclo de trabajo de la señal PWM.
+
 **DEMOSTRACIÓN EN PROTEUS**
  
 ## Preguntas y resultados
