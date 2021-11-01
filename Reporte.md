@@ -21,7 +21,7 @@ d.	Se debe de observar como la intensidad del led varía de acuerdo al ciclo de 
 **SIMULACIÓN EN PROTEUS**
  
 ## Preguntas y resultados
-1.	¿Cuál timer da servicio al PWM y cúal al ADC?
+1.	¿Cuál timer da servicio al PWM y cúal al ADC? El Timer 0 en ambos 
 2.	¿Cómo se da servicio de interrupción al PWM y al ADC?
 3.	Describa las ventajas y desventajas de atender al PWM y al ADC dentro del programa principal o una subrutina, en vez de un servicio de interrupción
  
