@@ -18,7 +18,7 @@ b.	El potencial es convertido en un código de 0 a 1023. El valor que se ha toma
 c.	El código se emplea para controlar el ciclo de trabajo de una salida PWM a 10KHz, en la que se conecta un led.
 d.	Se debe de observar como la intensidad del led varía de acuerdo al ciclo de trabajo de la señal PWM.
 
-**DEMOSTRACIÓN EN PROTEUS**
+**SIMULACIÓN EN PROTEUS**
  
 ## Preguntas y resultados
 1.	¿Cuál timer da servicio al PWM y cúal al ADC?
