@@ -8,11 +8,16 @@ Hacer uso de los registros de configuración del ADC y PWM. 20 puntos extras si 
 
 ## Material
 * Protoboard
+![](https://github.com/andreamgr/Practica5/blob/main/protoboard.jpg)
 * PIC18F4550
+![](https://github.com/andreamgr/Practica5/blob/main/PIC18.jpg)
 * Potenciómetro
+![](https://github.com/andreamgr/Practica5/blob/main/potenciometro.jpg)
 * LCD 16x4
+![](https://github.com/andreamgr/Practica5/blob/main/lcd.jpg)
 * Led
- 
+![](https://github.com/andreamgr/Practica5/blob/main/leds.jpg)
+
 ## Desarrollo
 La práctica deberá funcionar de la siguiente manera: a. Al girar la perilla del potenciómetro, se modificará el potencial que entrega a la terminal del ADC del PIC.
 b.El potencial es convertido en un código de 0 a 1023. El valor que se ha tomado del potenciómetro, mostrado en el LCD.
@@ -24,6 +29,7 @@ d.Se debe de observar como la intensidad del led varía de acuerdo al ciclo de t
 ## Preguntas y resultados
 1.¿Cuál timer da servicio al PWM y cúal al ADC? El Timer 0 en ambos 
 2.¿Cómo se da servicio de interrupción al PWM y al ADC?
+![](https://github.com/andreamgr/Practica5/blob/main/servicio.jpeg)
 3.Describa las ventajas y desventajas de atender al PWM y al ADC dentro del programa principal o una subrutina, en vez de un servicio de interrupción
  
 ## Video
