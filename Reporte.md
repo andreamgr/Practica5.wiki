@@ -25,6 +25,7 @@ c.El código se emplea para controlar el ciclo de trabajo de una salida PWM a 10
 d.Se debe de observar como la intensidad del led varía de acuerdo al ciclo de trabajo de la señal PWM.
 
 **SIMULACIÓN EN PROTEUS**
+![](https://github.com/andreamgr/Practica5/blob/main/proteus.jpeg)
  
 ## Preguntas y resultados
 1.¿Cuál timer da servicio al PWM y cúal al ADC? El Timer 0 en ambos 
