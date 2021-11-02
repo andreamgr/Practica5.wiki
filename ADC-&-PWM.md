@@ -46,6 +46,7 @@ Y esto con la lectura del ADC y su rutina de interrupción nos permite variar la
 
 
 3.Describa las ventajas y desventajas de atender al PWM y al ADC dentro del programa principal o una subrutina, en vez de un servicio de interrupción
- 
-## Video
-https://youtu.be/CP7rhqAdDIE
+
+## Video Final
+En el siguiente video se muestra la demostración de forma física.
+**https://youtu.be/CP7rhqAdDIE**
